@@ -7,9 +7,9 @@
         "build": "webpack --config webpack.config.js"
     },
     "dependencies": {
-        "three": "^0.128.0",
         "particles.js": "^2.0.0",
-        "serve": "^11.3.2"
+        "serve": "^14.2.8",
+        "three": "^0.128.0"
     },
     "devDependencies": {
         "webpack": "^5.76.0",
